@@ -1,0 +1,76 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="122" y1="52" x2="1446" y2="890" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2E23FF"/>
+      <stop offset="0.34" stop-color="#5E75FF"/>
+      <stop offset="0.66" stop-color="#9857FF"/>
+      <stop offset="1" stop-color="#E4A4D2"/>
+    </linearGradient>
+    <linearGradient id="veilA" x1="81" y1="840" x2="1238" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7C5FA" stop-opacity="0.96"/>
+      <stop offset="0.22" stop-color="#D39EFF" stop-opacity="0.76"/>
+      <stop offset="0.54" stop-color="#7C6CFF" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="veilB" x1="516" y1="284" x2="1496" y2="676" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="0.28" stop-color="#B3A1FF" stop-opacity="0.24"/>
+      <stop offset="0.68" stop-color="#664CFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2143F4" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="veilC" x1="614" y1="932" x2="1260" y2="458" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1628CE" stop-opacity="0.96"/>
+      <stop offset="0.34" stop-color="#3550FF" stop-opacity="0.88"/>
+      <stop offset="0.72" stop-color="#8468FF" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(218 828) rotate(-27.4) scale(486 192)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="0.32" stop-color="#F6D2FF" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#F6D2FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1344 606) rotate(-43.1) scale(368 252)">
+      <stop stop-color="#1A2BCE" stop-opacity="0.94"/>
+      <stop offset="0.46" stop-color="#2036E9" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#2036E9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur160" x="-220" y="-220" width="2040" height="1340" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="80"/>
+    </filter>
+    <filter id="blur104" x="-140" y="-140" width="1880" height="1180" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <filter id="blur64" x="-100" y="-100" width="1800" height="1100" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <filter id="blur120soft" x="-220" y="-220" width="2040" height="1340" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <g filter="url(#blur160)" opacity="0.82">
+    <path d="M-106 802C136 828 420 668 682 497C948 324 1226 130 1718 -10V238C1397 205 1128 246 891 370C650 495 431 685 214 793C66 866 -53 905 -178 920L-106 802Z" fill="url(#veilA)"/>
+  </g>
+
+  <g filter="url(#blur104)" opacity="0.74">
+    <path d="M531 569C705 421 889 297 1110 181C1296 83 1456 48 1714 38V204C1510 198 1365 229 1199 319C1022 415 858 553 698 703C518 873 322 965 -34 998V876C242 852 390 689 531 569Z" fill="url(#veilB)"/>
+  </g>
+
+  <g filter="url(#blur64)" opacity="0.84">
+    <path d="M455 893C650 832 826 751 965 671C1117 583 1220 471 1336 385C1450 300 1571 254 1715 248V620C1640 672 1588 742 1522 812C1437 902 1326 955 1218 983C1058 1024 893 1024 723 1010C603 1001 491 985 362 975L455 893Z" fill="url(#veilC)"/>
+  </g>
+
+  <g filter="url(#blur120soft)" opacity="0.6">
+    <ellipse cx="240" cy="828" rx="320" ry="110" transform="rotate(-25 240 828)" fill="url(#glowLeft)"/>
+    <ellipse cx="1320" cy="620" rx="258" ry="176" transform="rotate(-41 1320 620)" fill="url(#glowRight)"/>
+  </g>
+
+  <g opacity="0.28" filter="url(#blur104)">
+    <path d="M109 158C322 44 643 24 841 92C1000 146 1170 227 1593 187" stroke="white" stroke-width="84" stroke-linecap="round"/>
+    <path d="M855 416C1052 234 1244 162 1536 138" stroke="#CDA5FF" stroke-width="52" stroke-linecap="round"/>
+  </g>
+
+  <rect width="1600" height="900" fill="white" fill-opacity="0.08"/>
+</svg>
